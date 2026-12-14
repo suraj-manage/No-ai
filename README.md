@@ -1,0 +1,2 @@
+# No-ai
+practice project
